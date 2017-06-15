@@ -10,5 +10,9 @@
 ***
 
 >## CS Staff Meeting
-1.
+1. Minutes _[DD MM YYYY]_ - 
+     * <b>Report</b> -
+2. Minutes _[DD MM YYYY]_ - 
+     * <b>Report</b> -
+
 ***
