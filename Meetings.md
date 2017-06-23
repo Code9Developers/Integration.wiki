@@ -6,7 +6,7 @@
 
 >## KPMG Meetings (Monthly)
 1. **Introductory Meeting:** _[24 May 2017]_ - N/A
-2. _**Phase 1:** _[23 June 2017]_ - Upcoming_
+2. _**Phase 1:** _[23 June 2017]_ - [Minutes #2](https://drive.google.com/open?id=0B_o9W-EclpZPb25RSDFKS3JhWlE)
 ***
 
 >## CS Staff Meeting
