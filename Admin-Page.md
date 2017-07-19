@@ -6,6 +6,7 @@
 * password_date
 * profile_pic
 * email
+* role 
 * employee_length
 * skills []
 * current_projects []
@@ -19,5 +20,6 @@
 * password (employee will be able to change password on profile page)
 * confirm_password
 * email
+* role (maybe a drop down but the input can only be **employee,manager,admin**)
 * skills (multiple skills)
 * past_projects (projects that the employee was assigned to before this system was created, should allow for multiple inputs)
