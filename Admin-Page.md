@@ -1,15 +1,15 @@
 ## DB Fields
-*id 
-*name
-*surname
-*password
-*password_date
-*profile_pic
-*email
-*employee_length
-*skills []
-*current_projects []
-*past_projects []
+* id 
+* name
+* surname
+* password
+* password_date
+* profile_pic
+* email
+* employee_length
+* skills []
+* current_projects []
+* past_projects []
 
 ## Inputs that should be on the admin page
 
