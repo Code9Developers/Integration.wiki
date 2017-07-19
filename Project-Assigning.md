@@ -2,7 +2,9 @@
 * project_ID(Created by KPMG/ mongo created)
 * project_name
 * project_description
-* project_owner_id //owner details will be in separate schema
+* project_owner_name
+* project_owner_contact
+* project_owner_email
 * project_manager_id //manager details will be in separate schema
 * employees_assigned[{EmpID,Role}]
 * skills_required (Will be an array of skills required e.g. ["accounting_skills","MS word"])
