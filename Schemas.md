@@ -10,7 +10,7 @@
 * position
 * employment length
 * skills []
-* current project []
+* current projects []
 * past projects []
 
 # Project
