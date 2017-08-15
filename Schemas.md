@@ -1,42 +1,42 @@
-#User
-*user id
-*user name
-*user surname
-*user password
-*password date
-*user contact
-*user email
-*role
-*position
-*employment length
-*skills []
-*current project []
-*past projects []
+# User
+* user id
+* user name
+* user surname
+* user password
+* password date
+* user contact
+* user email
+* role
+* position
+* employment length
+* skills []
+* current project []
+* past projects []
 
-#Project
-*project id
-*project name
-*project description
-*project start date
-*project end date
-*owner name
-*owner contact
-*owner email
-*manager id
-*employees assigned []
-*employee rates []
-*project budget
-*tasks []
+# Project
+* project id
+* project name
+* project description
+* project start date
+* project end date
+* owner name
+* owner contact
+* owner email
+* manager id
+* employees assigned []
+* employee rates []
+* project budget
+* tasks [] 
 
-#Task
-*task id
-*task description
-*project id
-*employees assigned []
+# Task
+* task id
+* task description
+* project id
+* employees assigned []
 
-#Notification
-*notification id
-*user id
-*message
-*date created
-*is read (T/F)
+# Notification
+* notification id
+* user id
+* message
+* date created
+* is read (T/F)
