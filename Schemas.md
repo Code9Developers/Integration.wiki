@@ -27,6 +27,7 @@
 * employee rates []
 * project budget
 * tasks [] 
+* status
 
 # Task
 * task id
