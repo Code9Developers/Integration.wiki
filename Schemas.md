@@ -28,11 +28,13 @@
 * project budget
 * tasks [] 
 * status
+* milestones [{}]
 
 # Task
 * task id
 * task description
 * project id
+* milestone id
 * employees assigned []
 
 # Notification
