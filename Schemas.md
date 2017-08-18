@@ -28,6 +28,7 @@
 * project budget
 * tasks [] 
 * status
+* project rating
 * milestones []
 
 # Milestones
