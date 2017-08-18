@@ -28,7 +28,13 @@
 * project budget
 * tasks [] 
 * status
-* milestones [{}]
+* milestones []
+
+# Milestones
+* milestone id
+* description
+* end date
+* tasks []
 
 # Task
 * task id
