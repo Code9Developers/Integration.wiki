@@ -4,3 +4,13 @@
 * get project duration
 * get all employees from project and their duration worked on project
 * store { manager id, }
+
+### Output example
+[
+ { manager_name:"manager1",
+   [{name:"employee1",hours_worked:34},{name:"employee2",hours_worked:55},...]
+ },
+ { manager_name:"manager2",
+   [{name:"employee1",hours_worked:56},{name:"employee2",hours_worked:5},...]
+ }
+]
