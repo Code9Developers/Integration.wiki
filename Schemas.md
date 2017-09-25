@@ -10,9 +10,9 @@
 * position
 * employment length
 * rate
-* skill { name, rating, counter }
-* current projects { id, skill }
-* past projects [ id, skill ]
+* skill [ { skill name, rating, counter } ]
+* current projects [ { project id, skill } ]
+* past projects [ { project id, skill } ]
 * events []
 
 # Project
@@ -25,8 +25,7 @@
 * owner contact
 * owner email
 * manager id
-* employees assigned []
-* employee rates []
+* employees assigned [ {employee id, skill }]
 * project budget
 * tasks [] 
 * status
@@ -48,7 +47,7 @@
 
 # Event
 * event id
-* description
+* event description
 * event start date
 * event end date
 
