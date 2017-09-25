@@ -9,9 +9,11 @@
 * role
 * position
 * employment length
-* skills []
-* current projects []
-* past projects []
+* rate
+* skill { name, rating, counter }
+* current projects { id, skill }
+* past projects [ id, skill ]
+* events []
 
 # Project
 * project id
@@ -44,9 +46,17 @@
 * milestone id
 * employees assigned []
 
+# Event
+* event id
+* description
+* event start date
+* event end date
+
 # Notification
 * notification id
 * user id
 * message
 * date created
 * is read (T/F)
+
+
