@@ -3,7 +3,6 @@
 * get manager from single project
 * get project duration
 * get all employees from project and their duration worked on project
-* store { manager id, }
 
 ### Output example
 [
