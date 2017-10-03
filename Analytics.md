@@ -6,27 +6,20 @@
 
 ### Output example
 [
-
-{ manager_name:"manager1",
-
-   [{name:"employee1",hours_worked:34},{name:"employee2",hours_worked:55},...]
- 
-},
- 
-{ manager_name:"manager2",
-   
-[{name:"employee1",hours_worked:56},{name:"employee2",hours_worked:5},...]
-
- }
-
-]
-
-### How it's implemented:
-[\n
  { manager_name:"manager1",
    [{name:"employee1",hours_worked:34},{name:"employee2",hours_worked:55},...]
  },
  { manager_name:"manager2",
    [{name:"employee1",hours_worked:56},{name:"employee2",hours_worked:5},...]
+ }
+]
+
+### How it's implemented:
+[
+ { manager_id:"manager1", employees_worked_with: 
+   [{employee_id:"employee1",hours_worked:34},{employee_id:"employee2",hours_worked:55},...]
+ },
+ { manager_id:"manager2", employee_worked_with: 
+   [{employee_id:"employee1",hours_worked:56},{employee_id:"employee2",hours_worked:5},...]
  }
 ]
