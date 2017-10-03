@@ -6,7 +6,7 @@
 
 ### Output example
 [
- { manager_name:"manager1",
+{ manager_name:"manager1",
    [{name:"employee1",hours_worked:34},{name:"employee2",hours_worked:55},...]
  },
  { manager_name:"manager2",
