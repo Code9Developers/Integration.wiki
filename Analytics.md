@@ -13,3 +13,13 @@
    [{name:"employee1",hours_worked:56},{name:"employee2",hours_worked:5},...]
  }
 ]
+
+### How it's implemented:
+[\n
+ { manager_name:"manager1",
+   [{name:"employee1",hours_worked:34},{name:"employee2",hours_worked:55},...]
+ },
+ { manager_name:"manager2",
+   [{name:"employee1",hours_worked:56},{name:"employee2",hours_worked:5},...]
+ }
+]
